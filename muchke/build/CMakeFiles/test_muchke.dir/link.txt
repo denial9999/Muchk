@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/test_muchke.dir/link.d CMakeFiles/test_muchke.dir/tests/test_muchke.c.o -o test_muchke  -Wl,-rpath,/home/artixbob1234/muchke/build libmuchke.so.0.1.0

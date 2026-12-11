@@ -1,0 +1,18 @@
+Start testing: Dec 11 18:10 CET
+----------------------------------------------------------
+1/1 Testing: smoke_test
+1/1 Test: smoke_test
+Command: "/home/artixbob1234/muchke/build/test_muchke"
+Directory: /home/artixbob1234/muchke/build
+"smoke_test" start time: Dec 11 18:10 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"smoke_test" end time: Dec 11 18:10 CET
+"smoke_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 11 18:10 CET

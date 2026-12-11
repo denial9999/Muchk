@@ -1,0 +1,10 @@
+/home/artixbob1234/muchke/build/CMakeFiles/muchke.dir
+/home/artixbob1234/muchke/build/CMakeFiles/muchke_cli.dir
+/home/artixbob1234/muchke/build/CMakeFiles/test_muchke.dir
+/home/artixbob1234/muchke/build/CMakeFiles/test.dir
+/home/artixbob1234/muchke/build/CMakeFiles/edit_cache.dir
+/home/artixbob1234/muchke/build/CMakeFiles/rebuild_cache.dir
+/home/artixbob1234/muchke/build/CMakeFiles/list_install_components.dir
+/home/artixbob1234/muchke/build/CMakeFiles/install.dir
+/home/artixbob1234/muchke/build/CMakeFiles/install/local.dir
+/home/artixbob1234/muchke/build/CMakeFiles/install/strip.dir

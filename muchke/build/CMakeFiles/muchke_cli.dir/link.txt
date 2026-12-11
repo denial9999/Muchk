@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/muchke_cli.dir/link.d CMakeFiles/muchke_cli.dir/src/muchke_cli.c.o -o muchke  -Wl,-rpath,/home/artixbob1234/muchke/build: libmuchke.so.0.1.0

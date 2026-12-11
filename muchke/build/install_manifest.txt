@@ -1,0 +1,5 @@
+/home/artixbob1234/.local/lib/libmuchke.so.0.1.0
+/home/artixbob1234/.local/lib/libmuchke.so.0
+/home/artixbob1234/.local/lib/libmuchke.so
+/home/artixbob1234/.local/bin/muchke
+/home/artixbob1234/.local/include/muchke.h
